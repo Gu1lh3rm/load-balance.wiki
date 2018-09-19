@@ -25,6 +25,6 @@ host    all             all             0.0.0.0/0               md5
 </pre>
 
 Pronto, agora é só restartar o PostgreSQL:
-<per>
+<pre>
 /etc/init.d/postgresql-8.4 restart
 </pre>
